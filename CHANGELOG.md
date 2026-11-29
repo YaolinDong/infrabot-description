@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1 — Unreleased
+## 0.1.1 — 2026-11-29
 
 - Replace the CAD effort and velocity placeholders with the controller torque thresholds and application speed cap from firmware 0.2.0.
 - Export the parent of the package share directory for Gazebo mesh resolution.
