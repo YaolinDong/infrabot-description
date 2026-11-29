@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>infrabot_description</name>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <description>URDF, mesh assets and identified parameters for the InfraBot H7C arm.</description>
   <maintainer email="dong1505lin@gmail.com">YaolinDong</maintainer>
   <author email="dong1505lin@gmail.com">YaolinDong</author>
@@ -16,5 +16,6 @@
   <exec_depend>rviz2</exec_depend>
   <export>
     <build_type>ament_cmake</build_type>
+    <gazebo_ros gazebo_model_path="${prefix}/.."/>
   </export>
 </package>
