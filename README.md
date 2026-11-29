@@ -63,7 +63,7 @@ Both scripts need only the Python standard library.
 
 ## Notes
 
-- `effort` and `velocity` limits are set to 100 for every joint and have not been checked against the motors. Do not use them as control limits.
+- Firmware 0.2.0 sets the J1–J7 application velocity cap to 3.14 rad/s (`INFRABOT_ARM_MAX_JOINT_VELOCITY`). The URDF effort limits follow the firmware torque monitor (`DM_ARM_TORQUE_LIMIT_NM`): 36 N·m for J1–J2, 25 N·m for J3–J4 and 9 N·m for J5–J7.
 - Collision geometry uses the visual meshes.
 - Friction `offset` and `spring` terms are only in [config/h7c_friction.yaml](config/h7c_friction.yaml); URDF loaders do not apply them.
 

@@ -25,7 +25,7 @@ base_link --Joint_1--> Link_1 --Joint_2--> Link_2 --Joint_3--> Link_3
 | `Joint_6` | -2 | 2 | 0.01774517461 | 0.1117289144 |
 | `Joint_7` | -1.8 | 1.8 | 0.02539361766 | 0.08116653803 |
 
-All joints also declare `effort=100` N·m and `velocity=100` rad/s. These values come from the export and have not been checked against the motors.
+Firmware 0.2.0 sets the J1–J7 application velocity cap to 3.14 rad/s (`INFRABOT_ARM_MAX_JOINT_VELOCITY`). The URDF effort limits follow the firmware torque monitor (`DM_ARM_TORQUE_LIMIT_NM`): 36 N·m for J1–J2, 25 N·m for J3–J4 and 9 N·m for J5–J7. The controller requests a controlled stop when measured torque stays at or above the threshold for 100 ms. The simulator reads the effort bounds from the URDF. See `joint_limit_provenance` in [the model manifest](../model_manifest.json).
 
 `Joint_2` and `Joint_4` have their lower limit at 0, so the zero configuration sits on those limits.
 

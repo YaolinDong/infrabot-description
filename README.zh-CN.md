@@ -63,7 +63,7 @@ python3 examples/forward_kinematics.py --positions 0 1.2 0 1.5 0 0.4 0
 
 ## 注意
 
-- 所有关节的 `effort`、`velocity` 均为 100，未与电机参数核对，不能作为控制限值。
+- 固件 0.2.0 的 `INFRABOT_ARM_MAX_JOINT_VELOCITY` 将 J1–J7 的应用层指令速度限制为 3.14 rad/s。URDF 的 `effort` 取自固件力矩监视阈值 `DM_ARM_TORQUE_LIMIT_NM`，J1–J2 为 36 N·m，J3–J4 为 25 N·m，J5–J7 为 9 N·m。
 - 碰撞几何直接使用外观网格。
 - 摩擦的 `offset`、`spring` 项只在 [config/h7c_friction.yaml](config/h7c_friction.yaml) 中，URDF 加载器不会使用。
 

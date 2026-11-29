@@ -127,7 +127,7 @@ def validate(repo=ROOT, scan_meshes=True):
     return {'passed': True, 'model': 'H7C', 'links': len(model['links']), 'joints': len(model['joints']),
             'revolute_joints': len(movable), 'mesh_files': len(meshes), 'total_mass_kg': total_mass,
             'source_physics_preserved': True, 'mesh_stats': mesh_stats,
-            'limitations': ['effort=100 and velocity=100 are inherited source values, not validated actuator ratings',
+            'limitations': ['effort and velocity follow the firmware torque monitor and application speed cap documented in joint_limit_provenance',
                             'collision geometry uses the full visual meshes; collision behavior is not validated',
                             'identified inertias and friction are supplied data, not independently re-identified here']}
 

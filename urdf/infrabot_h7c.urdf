@@ -48,7 +48,7 @@
     <parent link="base_link" />
     <child link="Link_1" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.8" upper="2.8" effort="100" velocity="100" />
+    <limit lower="-2.8" upper="2.8" effort="36" velocity="3.14" />
     <dynamics damping="0.1170042814" friction="0.6485503358" />
   </joint>
   <link name="Link_2">
@@ -76,7 +76,7 @@
     <parent link="Link_1" />
     <child link="Link_2" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="3.14" effort="100" velocity="100" />
+    <limit lower="0" upper="3.14" effort="36" velocity="3.14" />
     <dynamics damping="0.05456692991" friction="0.6212831549" />
   </joint>
   <link name="Link_3">
@@ -104,7 +104,7 @@
     <parent link="Link_2" />
     <child link="Link_3" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.8" upper="2.8" effort="100" velocity="100" />
+    <limit lower="-2.8" upper="2.8" effort="25" velocity="3.14" />
     <dynamics damping="0.3060837998" friction="0.4227659217" />
   </joint>
   <link name="Link_4">
@@ -132,7 +132,7 @@
     <parent link="Link_3" />
     <child link="Link_4" />
     <axis xyz="0 0 1" />
-    <limit lower="0" upper="3.14" effort="100" velocity="100" />
+    <limit lower="0" upper="3.14" effort="25" velocity="3.14" />
     <dynamics damping="0.2433215176" friction="0.4968016721" />
   </joint>
   <link name="Link_5">
@@ -160,7 +160,7 @@
     <parent link="Link_4" />
     <child link="Link_5" />
     <axis xyz="0 0 1" />
-    <limit lower="-2.8" upper="2.8" effort="100" velocity="100" />
+    <limit lower="-2.8" upper="2.8" effort="9" velocity="3.14" />
     <dynamics damping="0.01604760697" friction="0.09435067175" />
   </joint>
   <link name="Link_6">
@@ -188,7 +188,7 @@
     <parent link="Link_5" />
     <child link="Link_6" />
     <axis xyz="0 0 1" />
-    <limit lower="-2" upper="2" effort="100" velocity="100" />
+    <limit lower="-2" upper="2" effort="9" velocity="3.14" />
     <dynamics damping="0.01774517461" friction="0.1117289144" />
   </joint>
   <link name="Link_7">
@@ -216,7 +216,7 @@
     <parent link="Link_6" />
     <child link="Link_7" />
     <axis xyz="0 0 1" />
-    <limit lower="-1.8" upper="1.8" effort="100" velocity="100" />
+    <limit lower="-1.8" upper="1.8" effort="9" velocity="3.14" />
     <dynamics damping="0.02539361766" friction="0.08116653803" />
   </joint>
   <link name="Link_flange" />

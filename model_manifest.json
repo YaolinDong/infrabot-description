@@ -3,7 +3,7 @@
   "created": "2026-11-20",
   "source_export": "infrabot-H7C_urdf_261116",
   "published_sha256": {
-    "urdf/infrabot_h7c.urdf": "12de085324c2aeca1c033eaa724ae24b7a8ccb366e2283c08e1a5ed2456a00a4",
+    "urdf/infrabot_h7c.urdf": "aafe34a48a888d54118eb27fa41cdc014174d9a677b6f515365b0bd1a4590452",
     "config/h7c_friction.yaml": "d624952e73d2c477b5811b9c5a1d44ceb417ae3d10490472d614edb522556964",
     "config/model.json": "293fc3e8384a0af2393e88f8b86f9ba5370d2dbb782d490b5e73425a0f51f0fa",
     "meshes/h7c/Link_1.STL": "476fdd41fe96993e5cef7d945106923220a41ed0a9a887aef914f615da123070",
@@ -449,8 +449,8 @@
         "limit": {
           "lower": -2.8,
           "upper": 2.8,
-          "effort": 100.0,
-          "velocity": 100.0
+          "effort": 36.0,
+          "velocity": 3.14
         },
         "dynamics": {
           "damping": 0.1170042814,
@@ -479,8 +479,8 @@
         "limit": {
           "lower": 0.0,
           "upper": 3.14,
-          "effort": 100.0,
-          "velocity": 100.0
+          "effort": 36.0,
+          "velocity": 3.14
         },
         "dynamics": {
           "damping": 0.05456692991,
@@ -509,8 +509,8 @@
         "limit": {
           "lower": -2.8,
           "upper": 2.8,
-          "effort": 100.0,
-          "velocity": 100.0
+          "effort": 25.0,
+          "velocity": 3.14
         },
         "dynamics": {
           "damping": 0.3060837998,
@@ -539,8 +539,8 @@
         "limit": {
           "lower": 0.0,
           "upper": 3.14,
-          "effort": 100.0,
-          "velocity": 100.0
+          "effort": 25.0,
+          "velocity": 3.14
         },
         "dynamics": {
           "damping": 0.2433215176,
@@ -569,8 +569,8 @@
         "limit": {
           "lower": -2.8,
           "upper": 2.8,
-          "effort": 100.0,
-          "velocity": 100.0
+          "effort": 9.0,
+          "velocity": 3.14
         },
         "dynamics": {
           "damping": 0.01604760697,
@@ -599,8 +599,8 @@
         "limit": {
           "lower": -2.0,
           "upper": 2.0,
-          "effort": 100.0,
-          "velocity": 100.0
+          "effort": 9.0,
+          "velocity": 3.14
         },
         "dynamics": {
           "damping": 0.01774517461,
@@ -629,8 +629,8 @@
         "limit": {
           "lower": -1.8,
           "upper": 1.8,
-          "effort": 100.0,
-          "velocity": 100.0
+          "effort": 9.0,
+          "velocity": 3.14
         },
         "dynamics": {
           "damping": 0.02539361766,
@@ -705,5 +705,11 @@
         "spring": 0.001060621837
       }
     }
+  },
+  "joint_limit_provenance": {
+    "changed": "2026-11-29",
+    "reason": "The CAD export declared effort=100 and velocity=100 as placeholders; replaced with the limits the controller enforces.",
+    "velocity": "infrabot-firmware 0.2.0 protocol/infrabot/protocol.h INFRABOT_ARM_MAX_JOINT_VELOCITY (application cap for J1-J7)",
+    "effort": "infrabot-firmware 0.2.0 control/control_config.h DM_ARM_TORQUE_LIMIT_NM = 0.9 x min(peak torque, TMAX)"
   }
 }
